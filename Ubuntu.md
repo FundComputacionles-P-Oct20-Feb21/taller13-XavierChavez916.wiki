@@ -1,5 +1,6 @@
 # Ubuntu
-
+![Cuadro de Ubuntu](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-XavierChavez916/blob/main/Ubuntu.png?raw=true)
+![Cuadro de Ubuntu2](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-XavierChavez916/blob/main/Ubuntu2.png?raw=true)
 
 # Bibliografia
 swhosting. (2018). swhosting. Obtenido de El nuevo Ubuntu 18.04 LTS : https://www.swhosting.com/blog/el-nuevo-ubuntu-18-04-lts-bionic-beaver-disponible-conoce-las-novedades/
